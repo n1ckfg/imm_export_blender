@@ -8,3 +8,11 @@ Temp/
 .vs/
 venv/
 .venv/
+
+scratch/
+
+# Phase B (Blender add-on)
+dist/
+*.imm
+out/
+.pytest_cache/

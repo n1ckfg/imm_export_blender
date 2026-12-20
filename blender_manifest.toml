@@ -1,0 +1,25 @@
+schema_version = "1.0.0"
+id = "imm_export_blender"
+version = "0.1.0"
+name = "IMM Exporter"
+tagline = "Export Blender scenes to the IMM immersive media format (.imm)"
+maintainer = "Nick Fox-Gieg <n1ckfg@users.noreply.github.com>"
+type = "add-on"
+blender_version_min = "5.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Export .imm files and read image/audio files from disk"
+
+[build]
+paths_exclude_pattern = [
+    "__pycache__/",
+    ".git/",
+    "dist/",
+    "tests/",
+    "tools/",
+    "examples/",
+    "docs/",
+    "*.imm",
+    "out/",
+]
